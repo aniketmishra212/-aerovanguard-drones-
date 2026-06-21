@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroVanguard | Next-Gen Autonomous Drone Systems</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Rajdhani:wght@500;600;700&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Interactive Canvas Backdrop -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation Header -->
+    <header class="header blur-header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="url(#logo-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 17L12 22L22 17" stroke="url(#logo-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 12L12 17L22 12" stroke="url(#logo-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <defs>
+                        <linearGradient id="logo-grad" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#00f2fe"/>
+                            <stop offset="1" stop-color="#4facfe"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">AERO<span>VANGUARD</span></span>
+            </a>
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#technology" class="nav-link">Technology</a>
+                <a href="#fleet" class="nav-link">Fleet</a>
+                <a href="#telemetry" class="nav-link">Live Telemetry</a>
+                <a href="#solutions" class="nav-link">Solutions</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <a href="#telemetry" class="btn btn-nav-cta">
+                    <span class="btn-text">Launch Console</span>
+                    <span class="pulse-indicator"></span>
+                </a>
+                <button class="mobile-toggle" aria-label="Toggle navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="about">
+        <div class="hero-glow-1"></div>
+        <div class="hero-glow-2"></div>
+        <div class="hero-content container reveal">
+            <div class="hero-tag">
+                <span class="tag-pulse"></span>
+                <span>Autonomous Flight Technology</span>
+            </div>
+            <h1 class="hero-title">
+                Redefining the <br>
+                <span class="text-gradient">Aerial Frontier</span>
+            </h1>
+            <p class="hero-subtitle">
+                AeroVanguard constructs enterprise-grade autonomous drone systems combining aerospace engineering with AI edge compute for surveillance, industrial spraying, and high-speed delivery.
+            </p>
+            <div class="hero-buttons">
+                <a href="#fleet" class="btn btn-primary">
+                    <span>Explore Fleet</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </a>
+                <a href="#telemetry" class="btn btn-secondary">
+                    <span>View Live Simulation</span>
+                </a>
+            </div>
+            
+            <!-- Quick Stats Bar -->
+            <div class="quick-stats-bar">
+                <div class="stat-item">
+                    <span class="stat-num" data-val="99.9">99.9%</span>
+                    <span class="stat-lbl">Mission Success Rate</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num" data-val="45">45</span>
+                    <span class="stat-lbl">Min Max Flight Time</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num" data-val="120">120</span>
+                    <span class="stat-lbl">Km/h Top Speed</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-scroll-indicator">
+            <span class="mouse-icon">
+                <span class="wheel"></span>
+            </span>
+            <span class="scroll-text">Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- Core Technology / Features Section -->
+    <section class="features-section container" id="technology">
+        <div class="section-header reveal">
+            <h2 class="section-title">Core Technology</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">Engineered to excel in demanding environments. Our platforms combine cutting-edge hardware and advanced flight-management algorithms.</p>
+        </div>
+
+        <div class="features-grid">
+            <!-- Feature Card 1 -->
+            <div class="feature-card reveal delay-1">
+                <div class="card-glow"></div>
+                <div class="card-icon-container">
+                    <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="12 2 2 7 12 12 22 7 12 2Z"></polygon>
+                        <polyline points="2 17 12 22 22 17"></polyline>
+                        <polyline points="2 12 12 17 22 12"></polyline>
+                    </svg>
+                </div>
+                <h3 class="card-title">AI Autonomous Pathing</h3>
+                <p class="card-text">Fully autonomous navigation utilizing dual Edge-AI processing units, allowing real-time 3D mapping and intelligent obstacle avoidance in GPS-denied environments.</p>
+                <div class="card-tech-list">
+                    <span>Edge AI</span>
+                    <span>LiDAR Slam</span>
+                </div>
+            </div>
+
+            <!-- Feature Card 2 -->
+            <div class="feature-card reveal delay-2">
+                <div class="card-glow"></div>
+                <div class="card-icon-container">
+                    <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                        <circle cx="12" cy="13" r="4"></circle>
+                    </svg>
+                </div>
+                <h3 class="card-title">8K UHD / Thermal Payload</h3>
+                <p class="card-text">Interchangeable gimbal payloads featuring 8K 60FPS optical zoom, long-wave thermal imaging, and multi-spectral sensors for high-precision operations.</p>
+                <div class="card-tech-list">
+                    <span>8K HDR</span>
+                    <span>FLIR Thermal</span>
+                </div>
+            </div>
+
+            <!-- Feature Card 3 -->
+            <div class="feature-card reveal delay-3">
+                <div class="card-glow"></div>
+                <div class="card-icon-container">
+                    <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="2" x2="12" y2="6"></line>
+                        <line x1="12" y1="18" x2="12" y2="22"></line>
+                        <line x1="4.93" y1="4.93" x2="7.76" y2="7.76"></line>
+                        <line x1="16.24" y1="16.24" x2="19.07" y2="19.07"></line>
+                        <line x1="2" y1="12" x2="6" y2="12"></line>
+                        <line x1="18" y1="12" x2="22" y2="12"></line>
+                        <line x1="6.34" y1="17.66" x2="9.17" y2="14.83"></line>
+                        <line x1="14.83" y1="9.17" x2="17.66" y2="6.34"></line>
+                    </svg>
+                </div>
+                <h3 class="card-title">Extended Range & Duration</h3>
+                <p class="card-text">Advanced solid-state battery technology combined with carbon-fiber-reinforced aerodynamic frames achieves flight times up to 45 minutes and 15km telemetry ranges.</p>
+                <div class="card-tech-list">
+                    <span>Solid State Battery</span>
+                    <span>15km Link</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Drone Fleet Showcase Section -->
+    <section class="fleet-section container" id="fleet">
+        <div class="section-header reveal">
+            <h2 class="section-title">The Fleet</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">Tailored aerial systems engineered for specific industry demands.</p>
+        </div>
+
+        <div class="fleet-container reveal">
+            <!-- Left: Drone Specs & Description -->
+            <div class="fleet-details">
+                <h3 id="fleet-drone-name" class="fleet-drone-name">SkySentinel V2</h3>
+                <span id="fleet-drone-category" class="fleet-drone-tag">Tactical Surveillance</span>
+                <p id="fleet-drone-desc" class="fleet-drone-desc">
+                    The SkySentinel V2 is our premier tactical quadcopter designed for security operations, boundary monitoring, and search & rescue. Equipped with multi-spectral thermal optics and optical zoom.
+                </p>
+
+                <!-- Specs Gauges -->
+                <div class="fleet-specs-grid">
+                    <div class="spec-gauge">
+                        <div class="spec-gauge-circle">
+                            <svg viewBox="0 0 36 36" class="circular-chart teal-chart">
+                                <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                <path id="spec-gauge-val-1" class="circle" stroke-dasharray="80, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            </svg>
+                            <span id="spec-gauge-text-1" class="gauge-value">12km</span>
+                        </div>
+                        <span class="gauge-label">Control Range</span>
+                    </div>
+
+                    <div class="spec-gauge">
+                        <div class="spec-gauge-circle">
+                            <svg viewBox="0 0 36 36" class="circular-chart purple-chart">
+                                <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                <path id="spec-gauge-val-2" class="circle" stroke-dasharray="90, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            </svg>
+                            <span id="spec-gauge-text-2" class="gauge-value">45 min</span>
+                        </div>
+                        <span class="gauge-label">Flight Duration</span>
+                    </div>
+
+                    <div class="spec-gauge">
+                        <div class="spec-gauge-circle">
+                            <svg viewBox="0 0 36 36" class="circular-chart blue-chart">
+                                <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                <path id="spec-gauge-val-3" class="circle" stroke-dasharray="25, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            </svg>
+                            <span id="spec-gauge-text-3" class="gauge-value">2.5kg</span>
+                        </div>
+                        <span class="gauge-label">Max Payload</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Interactive Drone Frame with 3D Rotation Hover Effect -->
+            <div class="fleet-visual">
+                <div class="drone-display-box">
+                    <div class="display-glow"></div>
+                    <div class="display-grid-overlay"></div>
+                    <img id="fleet-drone-img" src="assets/drone_surveillance.png" alt="SkySentinel V2 Surveillance Drone" class="drone-img">
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab Controls -->
+        <div class="fleet-tabs reveal">
+            <button class="fleet-tab active" data-drone="surveillance">
+                <span class="tab-number">01</span>
+                <span class="tab-label">SkySentinel V2</span>
+            </button>
+            <button class="fleet-tab" data-drone="agriculture">
+                <span class="tab-number">02</span>
+                <span class="tab-label">TerraSprayer X8</span>
+            </button>
+            <button class="fleet-tab" data-drone="delivery">
+                <span class="tab-number">03</span>
+                <span class="tab-label">AeroCourier Cargo</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Telemetry Control Center (Live Simulator) -->
+    <section class="telemetry-section" id="telemetry">
+        <div class="telemetry-bg-lines"></div>
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Telemetry Control Center</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Real-time telemetry and flight diagnostics streaming from active AeroVanguard systems.</p>
+            </div>
+
+            <div class="telemetry-grid reveal">
+                <!-- Video/Camera Feed Widget -->
+                <div class="telemetry-card video-feed-card">
+                    <div class="widget-header">
+                        <div class="widget-title">
+                            <span class="indicator active"></span>
+                            <span>Live Camera Stream [Sentinel_09]</span>
+                        </div>
+                        <span class="widget-badge">8K ULTRA STREAM</span>
+                    </div>
+                    <div class="video-container">
+                        <div class="hud-layer">
+                            <div class="hud-corner top-left"></div>
+                            <div class="hud-corner top-right"></div>
+                            <div class="hud-corner bottom-left"></div>
+                            <div class="hud-corner bottom-right"></div>
+                            <div class="hud-crosshair"></div>
+                            <div class="hud-data-top">ALT: <span id="hud-alt">142</span>m | SPD: <span id="hud-spd">42.5</span>km/h</div>
+                            <div class="hud-data-bottom">SYS: AUTOPILOT_ACTIVE | BAT: <span id="hud-bat">88</span>%</div>
+                        </div>
+                        <div class="static-noise"></div>
+                        <img id="hud-video-img" src="assets/drone_surveillance.png" alt="Mock Video Feed" class="feed-img">
+                    </div>
+                </div>
+
+                <!-- Live Metrics Readout -->
+                <div class="telemetry-card metrics-card">
+                    <div class="widget-header">
+                        <div class="widget-title">Flight Diagnostics</div>
+                        <span class="status-light green" id="telemetry-status-light">ONLINE</span>
+                    </div>
+                    
+                    <div class="metrics-list">
+                        <div class="metric-item">
+                            <span class="metric-name">Altitude (AGL)</span>
+                            <span class="metric-val font-mono" id="metric-altitude">142.4 m</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-name">Air Speed</span>
+                            <span class="metric-val font-mono" id="metric-speed">42.5 km/h</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-name">Signal Latency</span>
+                            <span class="metric-val highlight-blue font-mono" id="metric-latency">12 ms</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-name">Satellite Connection</span>
+                            <span class="metric-val highlight-blue font-mono" id="metric-gps">18 Sats (RTK)</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-name">Active Mission Coordinates</span>
+                            <span class="metric-val font-mono" id="metric-coords">28.6139° N, 77.2090° E</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Battery and System Health -->
+                <div class="telemetry-card diagnostics-card">
+                    <div class="widget-header">
+                        <div class="widget-title">Power & Propulsion Health</div>
+                        <span class="widget-badge" id="telemetry-drone-active">SKYSENTINEL V2</span>
+                    </div>
+                    
+                    <div class="power-diagnostics">
+                        <div class="battery-section">
+                            <div class="battery-label-group">
+                                <span>Main Battery Charge</span>
+                                <span id="diagnostics-battery-text" class="font-mono">88%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill" id="diagnostics-battery-bar" style="width: 88%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="motor-grid">
+                            <div class="motor-status">
+                                <span class="motor-dot online" id="motor-1-dot"></span>
+                                <span id="motor-1-text">Rotor 01 - OK (4200 RPM)</span>
+                            </div>
+                            <div class="motor-status">
+                                <span class="motor-dot online" id="motor-2-dot"></span>
+                                <span id="motor-2-text">Rotor 02 - OK (4195 RPM)</span>
+                            </div>
+                            <div class="motor-status">
+                                <span class="motor-dot online" id="motor-3-dot"></span>
+                                <span id="motor-3-text">Rotor 03 - OK (4205 RPM)</span>
+                            </div>
+                            <div class="motor-status">
+                                <span class="motor-dot online" id="motor-4-dot"></span>
+                                <span id="motor-4-text">Rotor 04 - OK (4200 RPM)</span>
+                            </div>
+                        </div>
+
+                        <div class="flight-actions-container">
+                            <button id="btn-relaunch" class="btn btn-small btn-glow-active">
+                                <span>Simulate Landing</span>
+                            </button>
+                            <button id="btn-toggle-telemetry" class="btn btn-small btn-secondary">
+                                <span>Pause Telemetry</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industry Solutions -->
+    <section class="solutions-section container" id="solutions">
+        <div class="section-header reveal">
+            <h2 class="section-title">Industry Solutions</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">Transforming high-cost manual work into automated, high-precision operations.</p>
+        </div>
+
+        <div class="solutions-container reveal">
+            <div class="solutions-tabs">
+                <button class="solution-tab active" data-solution="defense">Tactical & Security</button>
+                <button class="solution-tab" data-solution="agri">Precision Agriculture</button>
+                <button class="solution-tab" data-solution="logistics">Smart Logistics</button>
+            </div>
+            
+            <div class="solution-content-panel">
+                <div class="solution-pane active" id="pane-defense">
+                    <div class="pane-grid">
+                        <div class="pane-info">
+                            <h3>High-Security Aerial Surveillance</h3>
+                            <p>AeroVanguard drones operate under advanced cryptographic security protocols, providing encrypted live telemetry, real-time facial/object recognition at the edge, and thermal perimeter patrol without human pilots.</p>
+                            <ul class="solution-features">
+                                <li>256-bit AES End-to-End Encrypted Link</li>
+                                <li>Autonomous patrol schedule and geofencing</li>
+                                <li>AI automatic intruder classification</li>
+                            </ul>
+                        </div>
+                        <div class="pane-stats">
+                            <div class="p-stat">
+                                <span class="p-num">24/7</span>
+                                <span class="p-lbl">Operations Support</span>
+                            </div>
+                            <div class="p-stat">
+                                <span class="p-num">0.05s</span>
+                                <span class="p-lbl">Object Threat Detection</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="solution-pane" id="pane-agri">
+                    <div class="pane-grid">
+                        <div class="pane-info">
+                            <h3>Precision Spraying & Crop Protection</h3>
+                            <p>Equipped with micro-droplet spraying arrays and multispectral cameras, our octocopter platforms deliver precise application of fertilizers, pest control, and growth hormones, maximizing yields and reducing waste.</p>
+                            <ul class="solution-features">
+                                <li>Up to 25L heavy payload tank capacity</li>
+                                <li>Precision height-following radar sensors</li>
+                                <li>Auto-return to charging node on low payload</li>
+                            </ul>
+                        </div>
+                        <div class="pane-stats">
+                            <div class="p-stat">
+                                <span class="p-num">90%</span>
+                                <span class="p-lbl">Water Conserved</span>
+                            </div>
+                            <div class="p-stat">
+                                <span class="p-num">10x</span>
+                                <span class="p-lbl">Faster than Ground Rigs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="solution-pane" id="pane-logistics">
+                    <div class="pane-grid">
+                        <div class="pane-info">
+                            <h3>High-Speed Autonomous Delivery</h3>
+                            <p>Our cargo platform bridges the gap in express logistics. With hybrid VTOL capabilities, it executes point-to-point delivery of critical medical supplies or components over challenging terrains and congested urban airspace.</p>
+                            <ul class="solution-features">
+                                <li>Automatic loading/unloading pod integration</li>
+                                <li>Triple redundant flight controllers</li>
+                                <li>Parachute safety system in case of emergency</li>
+                            </ul>
+                        </div>
+                        <div class="pane-stats">
+                            <div class="p-stat">
+                                <span class="p-num">80km</span>
+                                <span class="p-lbl">Maximum Coverage</span>
+                            </div>
+                            <div class="p-stat">
+                                <span class="p-num">15min</span>
+                                <span class="p-lbl">Average Delivery Time</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Contact Form -->
+    <section class="contact-section container" id="contact">
+        <div class="section-header reveal">
+            <h2 class="section-title">Collaborate With Us</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">Request a live system demonstration or explore enterprise integration opportunities.</p>
+        </div>
+
+        <div class="contact-container reveal">
+            <!-- Left Info Panel -->
+            <div class="contact-info">
+                <h3>Contact Coordinates</h3>
+                <p>Fill out the telemetry form and our ground crew will establish communications within 24 hours.</p>
+                
+                <div class="contact-details-list">
+                    <div class="contact-detail-item">
+                        <span class="detail-icon">HQ</span>
+                        <div>
+                            <h4>Global Operations</h4>
+                            <p>Vector Aerospace Park, Sector 62, Noida, UP, India</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <span class="detail-icon">EM</span>
+                        <div>
+                            <h4>Secure Comms</h4>
+                            <p>operations@aerovanguard.tech</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Form Panel -->
+            <form id="system-contact-form" class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="contact-name">Operational Lead Name</label>
+                        <input type="text" id="contact-name" name="name" required placeholder="e.g. Captain Rohan Sen">
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email">Secure Email</label>
+                        <input type="email" id="contact-email" name="email" required placeholder="rohan@organization.com">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-interest">Primary System Interest</label>
+                    <select id="contact-interest" name="interest">
+                        <option value="surveillance">SkySentinel V2 (Surveillance)</option>
+                        <option value="agriculture">TerraSprayer X8 (Agriculture)</option>
+                        <option value="delivery">AeroCourier Cargo (Logistics)</option>
+                        <option value="custom">Enterprise Integration / Custom Build</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-msg">Mission Requirements Outline</label>
+                    <textarea id="contact-msg" name="message" rows="4" required placeholder="Describe operational range, payload requirements, and deployment environments..."></textarea>
+                </div>
+
+                <button type="submit" id="btn-submit-form" class="btn btn-primary btn-full">
+                    <span>Submit Inquiry Request</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-text">AERO<span>VANGUARD</span></span>
+                </a>
+                <p class="footer-desc">Constructing future autonomous aerial infrastructure. Designed, built, and tested for extreme durability.</p>
+            </div>
+            <div class="footer-links-col">
+                <h4>Capabilities</h4>
+                <a href="#technology">AI Pathing</a>
+                <a href="#technology">Sensor Payloads</a>
+                <a href="#technology">Solid State Power</a>
+            </div>
+            <div class="footer-links-col">
+                <h4>System Link</h4>
+                <a href="#fleet">Our Fleet</a>
+                <a href="#telemetry">Live Dashboard</a>
+                <a href="#solutions">Industry Verticals</a>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 AeroVanguard Drones. All Secure Encryption Active. All Rights Reserved.</p>
+            <div class="footer-security-tag">
+                <span class="green-dot"></span>
+                <span>SECURE SSL v3 ACTIVE</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Form Success Modal/Alert -->
+    <div id="success-alert" class="success-alert">
+        <div class="alert-content">
+            <svg class="success-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <div class="alert-texts">
+                <h4>Transmission Successful</h4>
+                <p>Telemetry handshake verified. Your request has been queued.</p>
+            </div>
+            <button id="btn-close-alert" class="btn-close">&times;</button>
+        </div>
+    </div>
+
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
